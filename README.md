@@ -1,6 +1,6 @@
-# Red Team para Codex
+# redTeam para Codex
 
-Red Team revisa código, repositorios y documentos desde varias perspectivas. Cada crítico trabaja con una lente. El juez contrasta las evidencias y el supervisor comprueba los descartes y la cobertura. El informe prioriza los problemas que se sostienen y propone arreglos.
+redTeam revisa código, repositorios y documentos desde varias perspectivas. Cada crítico trabaja con una lente. El juez contrasta las evidencias y el supervisor comprueba los descartes y la cobertura. El informe prioriza los problemas que se sostienen y propone arreglos.
 
 ## Instalación
 
@@ -18,7 +18,7 @@ codex plugin marketplace add .
 codex plugin add redTeam@redTeam-local
 ```
 
-En la aplicación de Codex también puedes instalar **Red Team** desde el marketplace **Red Team Local**. Abre un chat nuevo en el proyecto que quieras revisar y selecciona `redTeam:auditar` con el selector de habilidades.
+En la aplicación de Codex también puedes instalar **redTeam** desde el marketplace **redTeam Local**. Abre un chat nuevo en el proyecto que quieras revisar y selecciona `redTeam:auditar` con el selector de habilidades.
 
 Consulta la [documentación de marketplaces y plugins de Codex](https://developers.openai.com/plugins/build/plugins).
 

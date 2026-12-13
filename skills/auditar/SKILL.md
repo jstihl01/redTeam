@@ -3,7 +3,7 @@ name: auditar
 description: "Auditoría adversarial de calidad de código, repositorios y documentos. Úsala si te piden un red team, una revisión a fondo o sin piedad, hacer de abogado del diablo o comparar una nueva versión con una revisión anterior. Entrega hallazgos verificados con evidencias, prioridades y arreglos."
 ---
 
-# Red Team de calidad
+# redTeam de calidad
 
 Dirige la auditoría solicitada por el usuario. Prepara el objetivo, asigna una lente por encargo, contrasta los hallazgos y entrega un informe con lo revisado y los huecos. En Codex, interpreta la petición que acompaña a `$redTeam:auditar` o la que activó la habilidad.
 
