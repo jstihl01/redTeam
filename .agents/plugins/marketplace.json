@@ -1,11 +1,11 @@
 {
-  "name": "red-team-local",
+  "name": "redTeam-local",
   "interface": {
     "displayName": "Red Team Local"
   },
   "plugins": [
     {
-      "name": "red-team",
+      "name": "redTeam",
       "source": {
         "source": "local",
         "path": "./"

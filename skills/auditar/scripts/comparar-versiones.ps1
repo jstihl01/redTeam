@@ -4,7 +4,7 @@
 #
 # Uso:
 #   pwsh -NoProfile -File comparar-versiones.ps1 `
-#     -Anterior <ruta revisada> -Nueva <ruta nueva> -Salida <00-diferencias.md> [-Excluir ".git,node_modules,informes-red-team"]
+#     -Anterior <ruta revisada> -Nueva <ruta nueva> -Salida <00-diferencias.md> [-Excluir ".git,node_modules,informes-redTeam,informes-red-team"]
 #
 # Codigos de salida: 0 = hay diferencias, 3 = las dos versiones son identicas, 1 = error.
 
@@ -12,7 +12,7 @@ param(
     [Parameter(Mandatory = $true)][string]$Anterior,
     [Parameter(Mandatory = $true)][string]$Nueva,
     [Parameter(Mandatory = $true)][string]$Salida,
-    [string]$Excluir = ".git,node_modules,informes-red-team"
+    [string]$Excluir = ".git,node_modules,informes-redTeam,informes-red-team"
 )
 $ErrorActionPreference = "Stop"
 

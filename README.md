@@ -7,34 +7,34 @@ Red Team revisa código, repositorios y documentos desde varias perspectivas. Ca
 Desde GitHub, registra el repositorio como marketplace e instala el plugin:
 
 ```powershell
-codex plugin marketplace add jstihl01/red-team --ref main
-codex plugin add red-team@red-team-local
+codex plugin marketplace add jstihl01/redTeam --ref main
+codex plugin add redTeam@redTeam-local
 ```
 
 Con una copia local, ejecuta estos comandos desde la raíz de este directorio:
 
 ```powershell
 codex plugin marketplace add .
-codex plugin add red-team@red-team-local
+codex plugin add redTeam@redTeam-local
 ```
 
-En la aplicación de Codex también puedes instalar **Red Team** desde el marketplace **Red Team Local**. Abre un chat nuevo en el proyecto que quieras revisar y selecciona `red-team:auditar` con el selector de habilidades.
+En la aplicación de Codex también puedes instalar **Red Team** desde el marketplace **Red Team Local**. Abre un chat nuevo en el proyecto que quieras revisar y selecciona `redTeam:auditar` con el selector de habilidades.
 
 Consulta la [documentación de marketplaces y plugins de Codex](https://developers.openai.com/plugins/build/plugins).
 
 ## Uso
 
 ```text
-$red-team:auditar <objetivo> [rapido|normal|exhaustivo] [sin-escaneres] [nueva-version] [contexto o enfoque]
+$redTeam:auditar <objetivo> [rapido|normal|exhaustivo] [sin-escaneres] [nueva-version] [contexto o enfoque]
 ```
 
 | Petición | Resultado |
 |---|---|
-| `$red-team:auditar README.md rapido sin-escaneres` | Pasada rápida sobre un documento local |
-| `$red-team:auditar src/ usa subagentes y céntrate en la lógica de pagos` | Auditoría normal de una carpeta con un enfoque concreto |
-| `$red-team:auditar "docs/oferta final.md" exhaustivo` | Revisión a fondo de una ruta con espacios |
-| `$red-team:auditar https://github.com/org/repo` | Clona un repositorio para revisarlo mediante lectura estática |
-| `$red-team:auditar "C:\descargas\app.zip" nueva-version` | Contrasta el archivo con la última revisión del mismo objetivo |
+| `$redTeam:auditar README.md rapido sin-escaneres` | Pasada rápida sobre un documento local |
+| `$redTeam:auditar src/ usa subagentes y céntrate en la lógica de pagos` | Auditoría normal de una carpeta con un enfoque concreto |
+| `$redTeam:auditar "docs/oferta final.md" exhaustivo` | Revisión a fondo de una ruta con espacios |
+| `$redTeam:auditar https://github.com/org/repo` | Clona un repositorio para revisarlo mediante lectura estática |
+| `$redTeam:auditar "C:\descargas\app.zip" nueva-version` | Contrasta el archivo con la última revisión del mismo objetivo |
 
 También puedes pedirlo con tus palabras. Indicar el propósito, el público y tus preocupaciones ayuda a seleccionar las lentes y calibrar los hallazgos.
 
@@ -59,7 +59,7 @@ Con `nueva-version`, el plugin busca una revisión previa y compara el contenido
 ## Informe
 
 ```text
-informes-red-team/<objetivo>-<fecha>/
+informes-redTeam/<objetivo>-<fecha>/
 ├── INFORME.md
 ├── objetivo.txt
 ├── 00-plan.md
@@ -83,4 +83,4 @@ Empieza por `INFORME.md`. Incluye el veredicto, la confianza, los arreglos prior
 | Severidades y evidencias | [formato-hallazgo.md](skills/auditar/referencias/formato-hallazgo.md) |
 | Informe y huecos | [plantilla-informe.md](skills/auditar/referencias/plantilla-informe.md) y [protocolo-bloqueos.md](skills/auditar/referencias/protocolo-bloqueos.md) |
 
-El manifiesto está en [plugin.json](plugin.json) y el catálogo local en [marketplace.json](.agents/plugins/marketplace.json). La habilidad carga sus roles, referencias y scripts desde su propio directorio.
+El manifiesto está en [plugin.json](.codex-plugin/plugin.json) y el catálogo local en [marketplace.json](.agents/plugins/marketplace.json). La habilidad carga sus roles, referencias y scripts desde su propio directorio.
